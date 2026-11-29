@@ -16,7 +16,11 @@ This practical builds an Airline Tweet Sentiment Analyzer using Natural Language
 
 **Important:** The performance values below are the results supplied in the project report. Re-run the notebook to reproduce them in your own environment. The dataset file `Tweets.csv` is not included and must be downloaded separately.
 
----
+------
+## 📺 Presentation Video
+
+👉 **https://drive.google.com/file/d/1kmwR3SfuSy2SD7GK4B7VeyXmdcdiLr2x/view?usp=sharing**
+------------------------------------------------------------------------
 
 ## 🎯 Objectives
 
