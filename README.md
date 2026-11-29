@@ -19,7 +19,7 @@ This practical builds an Airline Tweet Sentiment Analyzer using Natural Language
 ------
 ## 📺 Presentation Video
 
-👉 **https://drive.google.com/file/d/1kmwR3SfuSy2SD7GK4B7VeyXmdcdiLr2x/view?usp=sharing**
+👉 **https://drive.google.com/file/d/14G879fesSoUrGhWRH8tZjjTuG1-Z_utr/view?usp=sharing**
 ------------------------------------------------------------------------
 
 ## 🎯 Objectives
